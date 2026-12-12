@@ -16,7 +16,8 @@ O objetivo da aplicação Java (`MenuTorneioXadrez`) é fornecer uma interface i
 │   ├── 01_tabelas.sql              # Criação do banco de dados, tabelas e chaves (DDL)
 │   ├── 02_triggers_procedures.sql  # Restrições de integridade (Triggers e Stored Procedure)
 │   ├── 03_inserts_gerados.sql      # Script SQL de carga inicial (gerado via Python)
-│   ├── 04_consultas.sql            # As 5 consultas analíticas em SQL puro
+│   ├── 04_consultas.sql            # 5 consultas 
+│   ├── 05_operacoes_invalidas.sql  # Operações inválidas para teste
 │   └── gerar_inserts.py            # Gerador automático de dados válidos em Python
 └── Workbench/
     ├── MenuTorneioXadrez.class     # Bytecode Java compilado

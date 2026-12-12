@@ -115,5 +115,4 @@ Ao iniciar o programa, estarão disponíveis as seguintes opções:
 3. **Consulta 3:** Lista os jogadores que jogaram **somente** em partidas localizadas nos hotéis onde estavam acomodados.
 4. **Consulta 4:** Lista os participantes que atuaram tanto como jogadores quanto como árbitros considerando todos os campeonatos.
 5. **Consulta 5:** Exibe a programação completa dos jogos por hotel, ordenados por data e salão, com filtro opcional por Hotel (**Y**) e Campeonato (**Z**).
-6. **Teste das Restrições:** Executa automaticamente 7 operações inválidas no banco para demonstrar o bloqueio pelas *Triggers* e *Constraints* (`SQLSTATE 45000`).
 0. **Sair:** Encerra a aplicação.
